@@ -5,7 +5,7 @@
    - "fixtures": our league and cup fixtures (add "Cup" at the end of a cup tie); a date that has passed drops off automatically.
      Postponed? Delete the line, or add it again with the new date. */
 window.HAWKS_LEAGUE = {
-  updated: "2026-11-02",
+  updated: "2026-11-10",
   us: "AFC Tickton U12 Hawks",
   league: "East Riding Girls Football League · U12 Whites",
   link: "https://fulltime.thefa.com/displayTeam.html?divisionseason=416865769&teamID=802136243",
@@ -13,19 +13,20 @@ window.HAWKS_LEAGUE = {
 
   /* [team, played, won, drawn, lost, points] */
   table: [
-    ["Hull United Juniors CIC U12 Whites Girls", 5, 5, 0, 0, 15],
-    ["South Cave Sporting Club U12 Panthers", 5, 5, 0, 0, 15],
-    ["AFC Tickton U12 Hawks", 5, 4, 0, 1, 12],
-    ["Cottingham Rangers AFC U12 Lionesses", 6, 4, 0, 2, 12],
-    ["Cottingham Rangers AFC U12 Girls Eagles", 5, 2, 0, 3, 6],
-    ["Parks AFC U12", 4, 1, 0, 3, 3],
-    ["AFC Preston U12 Girls", 7, 0, 1, 6, 1],
-    ["Brandesburton AFC U12 Girls", 7, 0, 1, 6, 1]
+    ["Hull United Juniors CIC U12 Whites Girls", 6, 6, 0, 0, 18],
+    ["South Cave Sporting Club U12 Panthers", 6, 6, 0, 0, 18],
+    ["AFC Tickton U12 Hawks", 6, 5, 0, 1, 15],
+    ["Cottingham Rangers AFC U12 Lionesses", 7, 5, 0, 2, 15],
+    ["Cottingham Rangers AFC U12 Girls Eagles", 6, 2, 0, 4, 6],
+    ["Parks AFC U12", 5, 1, 0, 4, 3],
+    ["AFC Preston U12 Girls", 8, 0, 1, 7, 1],
+    ["Brandesburton AFC U12 Girls", 8, 0, 1, 7, 1]
   ],
 
   /* Our results, newest first: [date YYYY-MM-DD, home team, away team, home goals, away goals, "Cup" or "" , note]
      FA Full-Time shows our scores but hides goals for the rest of the league, so only our totals are worked out. */
   results: [
+    ["2026-11-07", "Brandesburton AFC U12 Girls", "AFC Tickton U12 Hawks", 0, 19, ""],
     ["2026-10-31", "AFC Tickton U12 Hawks", "Parks AFC U12", 16, 0, ""],
     ["2026-10-17", "Malet Lambert YC U12 Belles", "AFC Tickton U12 Hawks", 2, 2, "Cup", "won 2–0 on penalties"],
     ["2026-10-10", "AFC Tickton U12 Hawks", "AFC Preston U12 Girls", 8, 0, ""],
@@ -36,7 +37,6 @@ window.HAWKS_LEAGUE = {
 
   /* [date YYYY-MM-DD, kick-off, home team, away team, venue, "Cup" for cup ties (leave off for league)] */
   fixtures: [
-    ["2026-11-07", "10:30", "Brandesburton AFC U12 Girls", "AFC Tickton U12 Hawks", "Brandesburton Recreation Ground"],
     ["2026-11-14", "09:15", "AFC Tickton U12 Hawks", "Cottingham Rangers AFC U12 Girls Eagles", "East Riding Leisure Beverley"],
     ["2026-11-21", "10:30", "Springhead U12 Falcons", "AFC Tickton U12 Hawks", "Springhead Avenue Playing Fields", "Cup"],
     ["2026-11-28", "09:15", "AFC Tickton U12 Hawks", "Brandesburton AFC U12 Girls", "East Riding Leisure Beverley"],
