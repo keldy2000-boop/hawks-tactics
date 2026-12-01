@@ -5,7 +5,7 @@
    - "fixtures": our league and cup fixtures (add "Cup" at the end of a cup tie); a date that has passed drops off automatically.
      Postponed? Delete the line, or add it again with the new date. */
 window.HAWKS_LEAGUE = {
-  updated: "2026-11-16",
+  updated: "2026-12-01",
   us: "AFC Tickton U12 Hawks",
   league: "East Riding Girls Football League · U12 Whites",
   link: "https://fulltime.thefa.com/displayTeam.html?divisionseason=416865769&teamID=802136243",
@@ -13,14 +13,14 @@ window.HAWKS_LEAGUE = {
 
   /* [team, played, won, drawn, lost, points] */
   table: [
-    ["Hull United Juniors CIC U12 Whites Girls", 7, 7, 0, 0, 21],
+    ["Hull United Juniors CIC U12 Whites Girls", 8, 8, 0, 0, 24],
+    ["AFC Tickton U12 Hawks", 8, 7, 0, 1, 21],
     ["South Cave Sporting Club U12 Panthers", 6, 6, 0, 0, 18],
-    ["AFC Tickton U12 Hawks", 7, 6, 0, 1, 18],
-    ["Cottingham Rangers AFC U12 Lionesses", 7, 5, 0, 2, 15],
-    ["Cottingham Rangers AFC U12 Girls Eagles", 7, 2, 0, 5, 6],
-    ["Parks AFC U12", 5, 1, 0, 4, 3],
-    ["AFC Preston U12 Girls", 8, 0, 1, 7, 1],
-    ["Brandesburton AFC U12 Girls", 9, 0, 1, 8, 1]
+    ["Cottingham Rangers AFC U12 Lionesses", 8, 6, 0, 2, 18],
+    ["Cottingham Rangers AFC U12 Girls Eagles", 9, 3, 0, 6, 9],
+    ["Parks AFC U12", 6, 1, 0, 5, 3],
+    ["AFC Preston U12 Girls", 9, 0, 1, 8, 1],
+    ["Brandesburton AFC U12 Girls", 10, 0, 1, 9, 1]
   ],
 
   /* Our results, newest first: [date YYYY-MM-DD, home team, away team, home goals, away goals, "Cup" or "" , note]
@@ -37,8 +37,6 @@ window.HAWKS_LEAGUE = {
 
   /* [date YYYY-MM-DD, kick-off, home team, away team, venue, "Cup" for cup ties (leave off for league)] */
   fixtures: [
-    ["2026-11-21", "10:30", "Springhead U12 Falcons", "AFC Tickton U12 Hawks", "Springhead Avenue Playing Fields", "Cup"],
-    ["2026-11-28", "09:15", "AFC Tickton U12 Hawks", "Brandesburton AFC U12 Girls", "East Riding Leisure Beverley"],
     ["2026-12-12", "09:15", "AFC Tickton U12 Hawks", "South Cave Sporting Club U12 Panthers", "East Riding Leisure Beverley"],
     ["2026-12-19", "10:30", "Parks AFC U12", "AFC Tickton U12 Hawks", "Courtland Road Playing Fields"],
     ["2027-01-09", "10:30", "Cottingham Rangers AFC U12 Lionesses", "AFC Tickton U12 Hawks", "Allam Sport Centre, Grass 3"],
